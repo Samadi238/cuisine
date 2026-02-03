@@ -1,0 +1,71 @@
+/* Style général de la page */
+body {
+  font-family: Arial, sans-serif; /* police simple */
+  margin: 0; /* supprime les marges par défaut */
+  background-color: #e25959; /* couleur de fond */
+
+}
+
+
+/* En-tête et pied de page */
+header, footer {
+  background-color: #530000; /* fond sombre */
+  color: rgb(117, 0, 0); /* texte blanc */
+  text-align: center; /* texte centré */
+  padding: 35px; /* espace intérieur */
+  background-image: url("");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-weight:bold ;
+}
+
+
+/* Menu de navigation */
+nav a {
+  color: rgb(218, 211, 211); /* liens blancs */
+  margin: 0 10px; /* espace entre les liens */
+  text-decoration:none ; /* enlève le soulignement */
+  font-weight: bold; /* texte en gras */
+}
+
+nav a:hover {
+  text-decoration: underline; /* souligné au survol */
+}
+
+/* Contenu principal */
+.contenu {
+  padding: 10px; /* espace autour du contenu */
+}
+
+/* Grille des plats */
+.plats {
+  display: grid; /* mise en grille */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* colonnes automatiques */
+  gap: 15px; /* espace entre les plats */
+}
+
+/* Carte d’un plat */
+.plat {
+  background-color: white; /* fond blanc */
+  border: 1px solid #ccc; /* bordure grise */
+  padding: 10px; /* espace intérieur */
+}
+
+/* Images */
+img {
+  width: 100%; /* image prend toute la largeur */
+  height: 150px; /* hauteur fixe */
+  object-fit: cover; /* image bien cadrée */
+}
+
+/* Titres */
+h3 {
+  margin: 10px 0 5px; /* marges */
+}
+
+/* Paragraphes */
+p {
+  font-size: 14px; /* taille du texte */
+  margin: 4px 0; /* espace entre lignes */
+}
